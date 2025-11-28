@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#heading {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: cursive;
+    margin: 20px;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.choice {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.choice img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    border: 2px solid black;
+    transition: 0.2s;
+}
+
+.choice img:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 60px red;
+}
+
+#Player,
+#Computer,
+#Result {
+    text-align: center;
+    font-family: cursive;
+    font-size: larger;
+}
